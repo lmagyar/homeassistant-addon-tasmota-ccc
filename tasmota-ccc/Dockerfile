@@ -5,7 +5,7 @@ FROM ${BUILD_FROM}
 # Setup base
 RUN \
     apk add --no-cache \
-        nginx=1.30.8-r1 \
+        nginx=1.30.8-r2 \
     \
     && mkdir -p /run/nginx
 
